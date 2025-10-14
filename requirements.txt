@@ -1,0 +1,7 @@
+psycopg2-binary
+SQLAlchemy
+pandas
+openai
+python-dotenv
+tabulate
+streamlit
